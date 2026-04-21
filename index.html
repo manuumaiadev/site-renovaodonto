@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renova Odontologia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- barra de progresso de scroll -->
+    <div id="progress-bar"></div>
+
+    <!-- ── NAVBAR ── -->
+    <header>
+        <nav id="navbar">
+            <img src="IMAGENS/logobola.png" alt="Renova Odontologia" class="logo">
+            <div class="menu" id="menu">
+                <a href="#sobre">Sobre</a>
+                <a href="#portfolio">Portfólio</a>
+                <a href="#equipe">Equipe</a>
+                <a href="#localizacao">Localização</a>
+            </div>
+            <a href="#agendamento" class="botao-agendar">Agende sua consulta</a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ── HERO ── -->
+    <div class="box">
+        <img src="IMAGENS/Gemini_Generated_Image_9dunb49dunb49dun.png" alt="Renova Odontologia - Clínica Odontológica em João Pessoa" id="hero-img">
+        <div class="hero-overlay">
+            <!-- blobs decorativos -->
+            <div class="hero-blob hero-blob-1"></div>
+            <div class="hero-blob hero-blob-2"></div>
+
+            <div class="hero-content">
+                <span class="hero-badge">✦ Clínica Odontológica</span>
+                <h1 class="hero-title">Transformamos<br><em>Sorrisos</em></h1>
+                <p class="hero-sub">Excelência técnica e atendimento humanizado para cuidar do sorriso que você merece.</p>
+                <div class="hero-actions">
+                    <a href="#agendamento" class="btn-gold">Agendar Consulta</a>
+                    <a href="#sobre" class="btn-outline">Conheça a Clínica</a>
+                </div>
+            </div>
+
+            <div class="hero-scroll">
+                <span>Rolar</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── SOBRE ── -->
+    <section id="sobre" class="sobre">
+        <div class="sobre-text reveal">
+            <span class="section-label">Quem Somos</span>
+            <h2>Nossa Missão</h2>
+            <p>
+                Na Renova Odontologia, nossa missão é transformar sorrisos por meio de um atendimento humanizado, aliado à excelência técnica e ao uso de tecnologia de ponta.
+            </p>
+            <p>
+                Contamos com uma equipe de especialistas comprometida em oferecer tratamentos personalizados, seguros e eficazes, sempre priorizando a saúde, o bem-estar e a confiança de cada paciente.
+            </p>
+        </div>
+        <div class="slider reveal">
+            <button class="prev" onclick="mudarImagem(-1)">&#10094;</button>
+            <img src="IMAGENS/recepção2.jpg" class="slide ativo" alt="Recepção da Renova Odontologia" loading="lazy">
+            <img src="IMAGENS/sala.png" class="slide" alt="Sala de atendimento da clínica" loading="lazy">
+            <img src="IMAGENS/entrada.png" class="slide" alt="Entrada da Renova Odontologia" loading="lazy">
+            <button class="next" onclick="mudarImagem(1)">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- ── PORTFÓLIO ── -->
+    <section id="portfolio">
+        <div class="section-header reveal">
+            <span class="section-label">Nossos Casos</span>
+            <h2>Portfólio</h2>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item reveal tilt-card">
+                <div class="portfolio-img-wrap">
+                    <img src="IMAGENS/clareamento.jpg" alt="Caso de clareamento dental" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <p>Clareamento</p>
+                        <span>Ver caso &rarr;</span>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal tilt-card">
+                <div class="portfolio-img-wrap">
+                    <img src="IMAGENS/restauraçãoeclaremanto.jpg" alt="Caso de restauração estética e clareamento" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <p>Restauração estética e Clareamento</p>
+                        <span>Ver caso &rarr;</span>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal tilt-card">
+                <div class="portfolio-img-wrap">
+                    <img src="IMAGENS/facetacarla.jpg" alt="Caso de facetas em resina" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <p>Facetas em Resina</p>
+                        <span>Ver caso &rarr;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── EQUIPE ── -->
+    <section id="equipe">
+        <div class="section-header reveal">
+            <span class="section-label">Especialistas</span>
+            <h2>Nossos Profissionais</h2>
+        </div>
+        <div class="dentists-grid">
+            <div class="team-member reveal tilt-card">
+                <div class="team-img-wrap">
+                    <img src="IMAGENS/Dralberto.JPG" alt="Dr. Alberto Lacerda" loading="lazy">
+                </div>
+                <p class="team-name">Dr. Alberto Lacerda</p>
+            </div>
+            <div class="team-member reveal tilt-card">
+                <div class="team-img-wrap">
+                    <img src="IMAGENS/drataisa.jpg" alt="Dra. Taisa Cabral" loading="lazy">
+                </div>
+                <p class="team-name">Dra. Taisa Cabral</p>
+            </div>
+            <div class="team-member reveal tilt-card">
+                <div class="team-img-wrap">
+                    <img src="img/dentista3.jpg" alt="Dra. Natália Viana" loading="lazy">
+                </div>
+                <p class="team-name">Dra. Natália Viana</p>
+            </div>
+            <div class="team-member reveal tilt-card">
+                <div class="team-img-wrap">
+                    <img src="IMAGENS/dramanuella.jpg" alt="Dra. Manuella Maia" loading="lazy">
+                </div>
+                <p class="team-name">Dra. Manuella Maia</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── LOCALIZAÇÃO ── -->
+    <section id="localizacao">
+        <div class="section-header reveal">
+            <span class="section-label">Onde Estamos</span>
+            <h2>Localização</h2>
+            <p class="localizacao-endereco">📍 Av. Severino Massa Spinelli, nº 270, Tambaú — João Pessoa, PB</p>
+        </div>
+        <div class="mapa reveal">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3924.525080162087!2d-34.82796202406058!3d-7.121822870841998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ace7e3f0e09bf1%3A0x123456789abcdef!2sRenova%20Odontologia!5e0!3m2!1spt-BR!2sbr!4v1234567890123"
+                width="100%"
+                height="420"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                title="Localização da Renova Odontologia no Google Maps">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- ── AGENDAMENTO ── -->
+    <section id="agendamento">
+        <div class="agendamento-inner">
+            <div class="agendamento-brand reveal">
+                <img src="IMAGENS/logobola.png" alt="Renova Odontologia" loading="lazy">
+                <h2>Pronto para transformar <span>seu sorriso?</span></h2>
+                <p>Entre em contato e nossa equipe irá te atender com toda a atenção que você merece.</p>
+                <div class="agendamento-contact">
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <span>(83) 99134-2727</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>renova.oe@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+            <div class="agendamento-form-wrap reveal">
+                <h3>Agende sua Consulta</h3>
+                <form class="agendamento-form" id="agendamento-form">
+                    <div class="field-wrap">
+                        <input type="text" id="nome" placeholder=" " required>
+                        <label for="nome">Seu nome completo</label>
+                    </div>
+                    <div class="field-wrap">
+                        <input type="tel" id="telefone" placeholder=" " required>
+                        <label for="telefone">Telefone com DDD</label>
+                    </div>
+                    <select id="servico">
+                        <option value="">Selecione o serviço desejado</option>
+                        <option value="Clareamento Dental">Clareamento Dental</option>
+                        <option value="Facetas em Resina">Facetas em Resina</option>
+                        <option value="Restauração Estética">Restauração Estética</option>
+                        <option value="Consulta de Avaliação">Consulta de Avaliação</option>
+                        <option value="Ortodontia">Ortodontia</option>
+                        <option value="Outro">Outro</option>
+                    </select>
+                    <button type="submit" class="whatsapp-btn">
+                        <span class="btn-icon">&#128172;</span>
+                        Agendar pelo WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="IMAGENS/logobola.png" alt="Renova Odontologia" loading="lazy">
+                <p>&copy; 2024 Renova Odontologia</p>
+            </div>
+            <div class="footer-contact">
+                <p>📞 (83) 99134-2727</p>
+                <p>📧 renova.oe@gmail.com</p>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.instagram.com/renova" target="_blank" aria-label="Instagram">
+                    <img src="IMAGENS/instagram-logo-9.png" alt="Instagram da Renova Odontologia" loading="lazy">
+                </a>
+                <a href="https://wa.me/5583991342727" target="_blank" aria-label="WhatsApp">
+                    <img src="IMAGENS/whatsapp-logo-2-1.png" alt="WhatsApp da Renova Odontologia" loading="lazy">
+                </a>
+            </div>
+        </div>
+        <p class="footer-legal">Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

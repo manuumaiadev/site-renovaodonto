@@ -941,6 +941,7 @@ footer {
 /* ── MOBILE (≤ 768px) ── */
 @media (max-width: 768px) {
     nav { padding: 0 20px; }
+    .logo { margin-left: calc(6% - 70px); } /* compensa a borda transparente do PNG */
     .hamburger { display: flex; width: 44px; height: 44px; align-items: center; justify-content: center; }
 
     .menu {
@@ -994,6 +995,7 @@ footer {
 
     /* toque não tem hover: legenda dos casos sempre visível */
     .portfolio-overlay { opacity: 1; }
+    .portfolio-overlay span { display: none; } /* não há página de caso para abrir */
 
     /* menos de 16px faz o iOS dar zoom ao focar */
     .field-wrap input, .agendamento-form select { font-size: 16px; }
@@ -1027,5 +1029,5 @@ footer {
 @media (max-width: 480px) {
     .dentists-grid { grid-template-columns: 1fr; }
     .agendamento-form-wrap { padding: 28px 16px; }
-    .whatsapp-btn { padding: 16px 8px; }
+    .whatsapp-btn { padding: 16px 8px; gap: 6px; font-size: 15px; }
 }

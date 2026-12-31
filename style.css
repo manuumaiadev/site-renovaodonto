@@ -941,12 +941,12 @@ footer {
 /* ── MOBILE (≤ 768px) ── */
 @media (max-width: 768px) {
     nav { padding: 0 20px; }
-    .hamburger { display: flex; }
+    .hamburger { display: flex; width: 44px; height: 44px; align-items: center; justify-content: center; }
 
     .menu {
         display: none;
-        position: fixed;
-        top: var(--nav-h);
+        position: absolute;
+        top: 100%;
         left: 0;
         width: 100%;
         flex-direction: column;
@@ -966,8 +966,38 @@ footer {
     .menu a::after { display: none; }
     .botao-agendar { display: none; }
 
-    .hero-overlay { padding: 0 6%; }
-    .hero-title { font-size: clamp(2.4rem, 10vw, 3.6rem); }
+    /* foto em cima, texto embaixo: a imagem é larga e o sorriso some no recorte de tela cheia */
+    .box { height: auto; background: var(--verde-escuro); }
+    .box > img {
+        position: absolute;
+        top: 0; left: 0;
+        height: 52vh;
+        height: 52svh;
+        object-position: 74% top;
+    }
+    .hero-overlay {
+        position: relative;
+        min-height: 100vh;
+        min-height: 100svh;
+        justify-content: flex-end;
+        padding: 40vh 6% 32px;
+        padding: 40svh 6% 32px;
+        background: linear-gradient(to bottom,
+            rgba(12,36,26,0.55) 0, transparent 110px,
+            transparent 30svh, var(--verde-escuro) 52svh);
+    }
+    .hero-title { font-size: clamp(2.1rem, 11vw, 3.6rem); margin-bottom: 14px; }
+    .hero-sub { margin-bottom: 26px; }
+    .hero-actions { flex-direction: column; gap: 12px; }
+    .btn-gold, .btn-outline { text-align: center; }
+    .hero-scroll { display: none; }
+
+    /* toque não tem hover: legenda dos casos sempre visível */
+    .portfolio-overlay { opacity: 1; }
+
+    /* menos de 16px faz o iOS dar zoom ao focar */
+    .field-wrap input, .agendamento-form select { font-size: 16px; }
+    .agendamento-form select { width: 100%; }
 
     .sobre {
         grid-template-columns: 1fr;
@@ -985,7 +1015,7 @@ footer {
     #localizacao { padding: 68px 24px; }
 
     #agendamento { padding: 68px 24px; }
-    .agendamento-inner { grid-template-columns: 1fr; gap: 44px; }
+    .agendamento-inner { grid-template-columns: minmax(0, 1fr); gap: 44px; }
     .agendamento-form-wrap { padding: 32px 24px; }
 
     footer { padding: 32px 20px 20px; }
@@ -996,4 +1026,6 @@ footer {
 
 @media (max-width: 480px) {
     .dentists-grid { grid-template-columns: 1fr; }
+    .agendamento-form-wrap { padding: 28px 16px; }
+    .whatsapp-btn { padding: 16px 8px; }
 }

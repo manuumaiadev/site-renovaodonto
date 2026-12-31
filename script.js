@@ -71,7 +71,9 @@ document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
 
 // ── 3D TILT NOS CARDS ──
+// só com mouse: no toque o card ficaria inclinado
 document.querySelectorAll('.tilt-card').forEach(card => {
+    if (!matchMedia('(hover: hover)').matches) return;
     card.addEventListener('mousemove', (e) => {
         const rect = card.getBoundingClientRect();
         const x  = e.clientX - rect.left  - rect.width  / 2;
